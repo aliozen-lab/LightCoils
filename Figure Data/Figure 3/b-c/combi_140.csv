@@ -1,0 +1,46 @@
+Application,NFIG
+Measurement,Noise Figure
+Date,Wednesday, April 01, 2026
+Time,2:02:54 AM
+
+DUT Setup Parameters
+DUT Type,Amplifier
+System Downconverter Status,False
+Side Band,Off
+
+External LO Parameters
+Ext LO Control State,False
+Ext LO Fixed Frequency,30000000000
+Ext LO Power,0
+Ext LO Start Frequency,10000000
+Ext LO Stop Frequency,3000000000
+LO Frequency Mode,Fixed
+LOSettlingTime,0.1
+Multiplier Denominator,1
+Multiplier Numerator,1
+Source Address,
+
+Measurement Parameters
+Average State,False
+Cal Tcold,296.5
+Meas Tcold,296.5
+ENR Mode,Table
+Frequency Context,RF
+Frequency Mode,Fixed
+Internal Preamp State,True
+Resolution Bandwidth,5000000
+RF Start Frequency,10000000
+RF Stop Frequency,3000000000
+Spot ENR,15.2
+Spot State,ENR
+Spot Thot,9892.8
+Sweep Average Number,100
+Sweep Points,11
+
+Corrected Measurement Results
+RF Frequency (Hz),IF Frequency (Hz),Noise Figure (dB),Noise Factor (lin),Gain (dB),Effective Temperature (K),Phot (dB),Pcold (dB)
+123200000,123200000,0.897850096225739,1.2296599149704,49.8232803344727,66.6013717651367,56.9601249694824,50.7995796203613
+
+Uncorrected Measurement Results
+RF Frequency (Hz),IF Frequency (Hz),Noise Figure (dB),Noise Factor (lin),Y Factor (dB),Effective Temperature (K),Phot (dB),Pcold (dB)
+123200000,123200000,0.898161053657532,1.22974789142609,6.16031455993652,66.6268997192383,56.6231842041016,50.4628753662109
